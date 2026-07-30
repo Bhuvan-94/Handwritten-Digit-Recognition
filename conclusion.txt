@@ -1,0 +1,4 @@
+Conclusion:
+The Artificial Neural Network (ANN) successfully learned to classify MNIST handwritten digits with high accuracy, proving the effectiveness of neural networks on image data. We constructed a model with two hidden layers (128 and 64 neurons), which were critical for the network to extract and learn non-linear, hierarchical patterns (like loops and edges) from the raw 784-pixel input. 
+
+One major advantage of Deep Learning over traditional Machine Learning is feature learning; DL models automatically learn the optimal feature representations from raw data without requiring tedious manual feature engineering. However, a limitation of ANNs, particularly fully connected dense networks like this one, is that they ignore the spatial structure of 2D images. Since the image is flattened into a 1D array, spatial dependencies between adjacent pixels are lost (a problem solved by Convolutional Neural Networks).
